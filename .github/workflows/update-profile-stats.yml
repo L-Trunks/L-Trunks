@@ -24,6 +24,24 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/update_profile_stats.py
+      - name: Verify monochrome metrics
+        run: |
+          python3 - <<'PY'
+          import re
+          import xml.etree.ElementTree as ET
+
+          svg = ET.parse('assets/github-metrics.svg').getroot()
+          colors = [
+              value for element in svg.iter()
+              for attribute, value in element.attrib.items()
+              if attribute in {'fill', 'stroke', 'stop-color'} and value != 'none'
+          ]
+          if not colors or any(
+              not re.fullmatch(r'#([0-9A-F]{2})\1\1', value.upper())
+              for value in colors
+          ):
+              raise SystemExit('Metrics SVG must use only neutral gray paints.')
+          PY
       - name: Publish updated SVG
         run: |
           if git diff --quiet -- assets/github-metrics.svg; then

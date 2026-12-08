@@ -27,17 +27,17 @@ def render(repositories, followers, date):
         x = 25 + index % 2 * 186
         y = 102 + index // 2 * 73
         cells.append(f'''    <text x="{x}" y="{y}" font-size="33" font-weight="700">{value:,}</text>
-    <text x="{x}" y="{y + 27}" font-size="17" fill="#B5C7E2">{label}</text>''')
+    <text x="{x}" y="{y + 27}" font-size="17" fill="#B8B8B8">{label}</text>''')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="408" height="249" viewBox="0 0 408 249" role="img" aria-labelledby="title desc">
   <title id="title">GitHub 公开数据</title>
   <desc id="desc">{description}。公开数据快照 {date:%Y-%m-%d}。</desc>
-  <rect x=".5" y=".5" width="407" height="248" rx="15" fill="#111D34" stroke="#314A70"/>
-  <path d="M25 61H383M25 141H383M25 211H383M203 73V200" fill="none" stroke="#364C6D"/>
-  <path d="M369 38l14-14m-10 0h10v10" fill="none" stroke="#98C9FA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <g fill="#F4F8FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect x=".5" y=".5" width="407" height="248" rx="10" fill="#141414" stroke="#3A3A3A"/>
+  <path d="M25 61H383M25 141H383M25 211H383M203 73V200" fill="none" stroke="#3D3D3D"/>
+  <path d="M369 38l14-14m-10 0h10v10" fill="none" stroke="#D4D4D4" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#F5F5F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
     <text x="25" y="41" font-size="24" font-weight="700">GitHub 公开数据</text>
 {chr(10).join(cells)}
-    <text x="25" y="231" fill="#B5C7E2" font-size="16">快照  {date:%Y-%m-%d} UTC</text>
+    <text x="25" y="231" fill="#B8B8B8" font-size="16">快照  {date:%Y-%m-%d} UTC</text>
   </g>
 </svg>
 '''
