@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="249" viewBox="0 0 408 249" role="img" aria-labelledby="title desc">
+  <title id="title">技术栈</title>
+  <desc id="desc">语言 TypeScript / JS / Python / Rust；Web Vue / React / Next.js / FastAPI；AI / 影像 Agent Skills / ComfyUI / Blender；系统 Win32 / PowerShell / Docker</desc>
+  <rect x=".5" y=".5" width="407" height="248" rx="15" fill="#F2F6FE" stroke="#B2C3DE"/>
+  <path d="M25 61H383M25 108H383M25 149H383M25 190H383" stroke="#CCD8EB" fill="none"/>
+  <g fill="#172844" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="25" y="41" font-size="24" font-weight="700">技术栈</text>
+    <g font-size="17">
+    <circle cx="28" cy="87" r="3" fill="#6474BD"/>
+    <text x="40" y="92" fill="#243F68" font-weight="650">语言</text>
+    <text x="123" y="92">TypeScript / JS / Python / Rust</text>
+    <circle cx="28" cy="128" r="3" fill="#6474BD"/>
+    <text x="40" y="133" fill="#243F68" font-weight="650">Web</text>
+    <text x="123" y="133">Vue / React / Next.js / FastAPI</text>
+    <circle cx="28" cy="169" r="3" fill="#6474BD"/>
+    <text x="40" y="174" fill="#243F68" font-weight="650">AI / 影像</text>
+    <text x="123" y="174">Agent Skills / ComfyUI / Blender</text>
+    <circle cx="28" cy="210" r="3" fill="#6474BD"/>
+    <text x="40" y="215" fill="#243F68" font-weight="650">系统</text>
+    <text x="123" y="215">Win32 / PowerShell / Docker</text>
+    </g>
+  </g>
+  <g stroke="#6474BD" fill="none" stroke-width="1.5" stroke-linejoin="round">
+    <path d="m366 29 8-5 8 5-8 5Zm0 5 8 5 8-5m-16 5 8 5 8-5"/>
+  </g>
+</svg>

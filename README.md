@@ -1,71 +1,28 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=%F0%9F%91%8B+Hi%2C+I'm+Chris;Full+Stack+Developer+%F0%9F%9A%80;Always+Learning%2C+Always+Building+%F0%9F%94%A5" alt="Typing SVG" />
-</h1>
-
 <p align="center">
-  <em>保持好奇</em>
+  <picture>
+    <source media="(max-width: 640px)" srcset="./assets/hero-banner-mobile.svg">
+    <img src="./assets/hero-banner.svg" width="832" alt="Chris / L-Trunks，全栈开发与 AI 工程。保持好奇 · Beijing">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://chriser.cc"><img src="https://img.shields.io/badge/Blog-chriser.cc-58A6FF?style=flat-square&logo=google-chrome&logoColor=white" /></a>
-  <a href="mailto:liangyubingli@gmail.com"><img src="https://img.shields.io/badge/Email-liangyubingli@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/L-Trunks"><img src="https://img.shields.io/badge/Location-Beijing%2C%20China-success?style=flat-square&logo=google-maps&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=L-Trunks&style=flat-square&color=58A6FF" alt="Profile Views" />
+  <a href="https://chriser.cc">chriser.cc</a> · <a href="mailto:liangyubingli@gmail.com">liangyubingli@gmail.com</a>
 </p>
 
----
-
-### 🧑‍💻 About Me
-
-- 🔭 全栈开发者，热衷于将想法变为可运行的产品
-- 🛠️ 日常技术栈：**TypeScript / Python / Vue / React / Next.js / FastAPI**
-- 🐧 Linux 深度用户，Arch Linux 日常使用
-- 🤖 对 AI/ML 工程有浓厚兴趣，探索本地推理与 AI Agent
-- 🎵 业余时间折腾 AI 音乐制作和视频生成
-- 🌏 个人博客：[chriser.cc](https://chriser.cc)
-
----
-
-### 🛠️ Tech Stack
+## 精选项目
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,vue,react,nextjs,nodejs,fastapi,docker,linux,git,nginx,sqlite,tailwind&perline=7" />
+  <a href="https://github.com/L-Trunks/ai-film-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-film-dark.svg"><img src="./assets/card-film.svg" width="408" alt="ai-film-skills — 本地 AI 短片，Agent Skills / LTX / Wan"></picture></a>
+  <a href="https://github.com/L-Trunks/popsci-3d-explainer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-3d-dark.svg"><img src="./assets/card-3d.svg" width="408" alt="popsci-3d-explainer — 3D 科普管线，Blender / 对齐 / 渲染"></picture></a>
+  <a href="https://github.com/L-Trunks/ai-portrait-light"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-light-dark.svg"><img src="./assets/card-light.svg" width="408" alt="ai-portrait-light — 人像光线实验，单变量对照 / 提示词 Skill"></picture></a>
+  <a href="https://github.com/L-Trunks/quota-usage-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-quota-dark.svg"><img src="./assets/card-quota.svg" width="408" alt="quota-usage-monitor — Windows 任务栏组件，Rust / Win32 / Fork"></picture></a>
+  <a href="https://github.com/L-Trunks/snapsend"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-snapsend-dark.svg"><img src="./assets/card-snapsend.svg" width="408" alt="SnapSend — 临时文件与文本分享，Next.js / FastAPI"></picture></a>
+  <a href="https://github.com/L-Trunks/MusicApp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-music-dark.svg"><img src="./assets/card-music.svg" width="408" alt="MusicApp — 移动端音乐播放器，TypeScript / PWA"></picture></a>
 </p>
 
----
-
-### 📊 GitHub Stats
-
-<!-- GitHub Stats: 使用公共实例，如果加载不出来可以自部署 -->
-<!-- 参考: https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own -->
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=L-Trunks&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&bg_color=0D1117&cache_seconds=86400" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=L-Trunks&theme=tokyonight&hide_border=true&background=0D1117" />
-</p>
+## 技术栈与 GitHub
 
 <p align="center">
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=L-Trunks&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8&cache_seconds=86400" />
-</p>
-
----
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=L-Trunks&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF" />
-</p>
-
----
-
-### 🏆 GitHub Trophies
-
-<!-- Trophy: 公共实例可能不稳定，加 margin 和 no-bg 减少加载压力 -->
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=L-Trunks&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=15&margin-h=15" />
-</p>
-
----
-
-<p align="center">
-  <em>If you like my projects, give them a ⭐ !</em>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg"><img src="./assets/tech-stack.svg" width="408" alt="技术栈：TypeScript、JavaScript、Python、Rust、Vue、React、Next.js、FastAPI、Agent Skills、ComfyUI、Blender、Win32、PowerShell、Docker"></picture>
+  <a href="https://github.com/L-Trunks?tab=repositories"><img src="./assets/github-metrics.svg" width="408" alt="GitHub 公开数据快照：公开仓库、非 Fork 仓库、获星合计和关注者"></a>
 </p>

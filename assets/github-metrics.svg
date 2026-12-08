@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="249" viewBox="0 0 408 249" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub 公开数据</title>
+  <desc id="desc">公开仓库 27，非 Fork 仓库 21，获星合计 51，关注者 12。公开数据快照 2026-12-08。</desc>
+  <rect x=".5" y=".5" width="407" height="248" rx="15" fill="#111D34" stroke="#314A70"/>
+  <path d="M25 61H383M25 141H383M25 211H383M203 73V200" fill="none" stroke="#364C6D"/>
+  <path d="M369 38l14-14m-10 0h10v10" fill="none" stroke="#98C9FA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#F4F8FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="25" y="41" font-size="24" font-weight="700">GitHub 公开数据</text>
+    <text x="25" y="102" font-size="33" font-weight="700">27</text>
+    <text x="25" y="129" font-size="17" fill="#B5C7E2">公开仓库</text>
+    <text x="211" y="102" font-size="33" font-weight="700">21</text>
+    <text x="211" y="129" font-size="17" fill="#B5C7E2">非 Fork 仓库</text>
+    <text x="25" y="175" font-size="33" font-weight="700">51</text>
+    <text x="25" y="202" font-size="17" fill="#B5C7E2">获星合计</text>
+    <text x="211" y="175" font-size="33" font-weight="700">12</text>
+    <text x="211" y="202" font-size="17" fill="#B5C7E2">关注者</text>
+    <text x="25" y="231" fill="#B5C7E2" font-size="16">快照  2026-12-08 UTC</text>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="140" viewBox="0 0 408 140" role="img" aria-labelledby="title desc">
+  <title id="title">popsci-3d-explainer</title>
+  <desc id="desc">3D 科普管线。Blender / 对齐 / 渲染。</desc>
+  <rect x=".5" y=".5" width="407" height="139" rx="15" fill="#F2F6FE" stroke="#B2C3DE"/>
+  <rect x=".5" y=".5" width="119" height="139" rx="15" fill="#DDEFFC"/>
+  <path d="M104 .5h15v139h-15" fill="#DDEFFC"/>
+  <path d="M119 1v138" stroke="#B2C3DE"/>
+  <rect x=".5" y=".5" width="407" height="139" rx="15" fill="none" stroke="#B2C3DE"/>
+  <g transform="translate(60 70)" color="#286082" stroke="#286082" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-43-31v-12h12m62 0h12v12m0 62v12H31m-62 0h-12V31" opacity=".48"/>
+    <path d="m0-29 26 14v29L0 29l-26-15v-29Zm0 29 26-15M0 0l-26-15M0 0v29m-26-15L0 0l26 14"/>
+    <path d="M0-29V0" stroke-dasharray="3 3"/>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="139" y="41" fill="#286082" font-size="17" font-weight="650">3D 科普管线</text>
+    <text x="139" y="74" fill="#172844" font-size="23" font-weight="700" letter-spacing="-.28">popsci-3d-explainer</text>
+    <text x="139" y="105" fill="#405574" font-size="17">Blender / 对齐 / 渲染</text>
+  </g>
+  <path d="M369 38l14-14m-10 0h10v10" fill="none" stroke="#286082" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
